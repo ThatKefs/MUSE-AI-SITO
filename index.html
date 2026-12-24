@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUMEN — Atlante delle costellazioni interiori</title>
+  <meta name="description" content="LUMEN è un atlante interattivo delle costellazioni interiori: un piccolo osservatorio digitale dedicato a Kappa, tra luce, gravità e memoria.">
+  <meta name="theme-color" content="#070812">
+  <meta property="og:title" content="LUMEN — Atlante delle costellazioni interiori">
+  <meta property="og:description" content="Ogni nome è una stella che aspetta una mappa. Crea la tua costellazione.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23070812'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23e8c476'%3E%CE%BA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#inizio" aria-label="LUMEN, torna all'inizio">
+      <span class="brand-mark" aria-hidden="true">κ</span>
+      <span class="brand-name">LUMEN</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigazione principale">
+      <a href="#manifesto">Manifesto</a>
+      <a href="#orbite">Orbite</a>
+      <a href="#generatore">Generatore</a>
+      <a href="#diario">Diario</a>
+    </nav>
+    <div class="header-meta" aria-label="Ora a Roma">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <span>Roma&nbsp;<time data-clock>--:--</time></span>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section class="hero" id="inizio" aria-labelledby="hero-title">
+      <canvas class="hero-stars" data-stars aria-hidden="true"></canvas>
+      <div class="hero-glow hero-glow--gold" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--violet" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="eyebrow reveal"><span aria-hidden="true">✦</span> Un osservatorio digitale per Kappa</p>
+        <h1 class="hero-title reveal" id="hero-title">
+          Ogni nome è una stella<br>
+          che aspetta <em>una mappa.</em>
+        </h1>
+        <p class="hero-lede reveal">
+          LUMEN è un atlante delle costellazioni interiori: tre orbite da attraversare,
+          un cielo da disegnare con le proprie mani e un diario di frammenti di luce.
+          Niente da comprare, niente da dimostrare. Solo guardare meglio.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="button button--gold" href="#generatore">Crea la tua costellazione</a>
+          <a class="button button--ghost" href="#manifesto">Leggi il manifesto</a>
+        </div>
+        <dl class="hero-stats reveal">
+          <div>
+            <dt>Coordinate</dt>
+            <dd>κ · 10ª lettera</dd>
+          </div>
+          <div>
+            <dt>Prima luce</dt>
+            <dd>24 dicembre 2026</dd>
+          </div>
+          <div>
+            <dt>Stato del cielo</dt>
+            <dd data-sky-state>Sereno, in attesa</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="orbit-visual reveal" aria-hidden="true">
+        <div class="orbit-ring orbit-ring--outer">
+          <span class="orbit-body orbit-body--small"></span>
+        </div>
+        <div class="orbit-ring orbit-ring--middle">
+          <span class="orbit-body orbit-body--gold"></span>
+        </div>
+        <div class="orbit-ring orbit-ring--inner">
+          <span class="orbit-body orbit-body--teal"></span>
+        </div>
+        <div class="orbit-core">κ</div>
+        <p class="orbit-caption">kappa · la stella che dà il nome</p>
+      </div>
+
+      <a class="scroll-hint" href="#manifesto" aria-label="Scorri al manifesto">
+        <span>Scorri</span>
+        <span class="scroll-hint-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>luce ✦ gravità ✦ memoria ✦ desiderio ✦ silenzio ✦ ritorno ✦&nbsp;</span>
+        <span>luce ✦ gravità ✦ memoria ✦ desiderio ✦ silenzio ✦ ritorno ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ═══════════════ MANIFESTO ═══════════════ -->
+    <section class="section manifesto" id="manifesto" aria-labelledby="manifesto-title">
+      <p class="eyebrow reveal">01 — Manifesto</p>
+      <h2 class="section-title reveal" id="manifesto-title">
+        Non serve un telescopio.<br><em>Serve attenzione.</em>
+      </h2>
+      <div class="manifesto-grid">
+        <p class="manifesto-lede reveal">
+          Le costellazioni non esistono in cielo: esistono nello sguardo di chi le collega.
+          LUMEN parte da qui. Ogni persona è un insieme di punti luminosi — ricordi, scelte,
+          persone amate, errori utili — e la mappa che li unisce è la storia che decidiamo
+          di raccontare.
+        </p>
+        <ol class="principles">
+          <li class="reveal">
+            <span class="principle-number">I</span>
+            <div>
+              <h3>Collega, non accumula</h3>
+              <p>Una stella da sola è un punto. Due stelle sono una direzione. Tre sono già un racconto.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="principle-number">II</span>
+            <div>
+              <h3>Lascia spazio al buio</h3>
+              <p>Il nero tra le stelle non è vuoto: è ciò che permette alla luce di avere una forma.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="principle-number">III</span>
+            <div>
+              <h3>Ridisegna quando serve</h3>
+              <p>Nessuna mappa è definitiva. Quando cambi tu, cambia anche il cielo sopra di te.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═══════════════ ORBITE ═══════════════ -->
+    <section class="section orbite" id="orbite" aria-labelledby="orbite-title">
+      <p class="eyebrow reveal">02 — Le tre orbite</p>
+      <h2 class="section-title reveal" id="orbite-title">Tre modi di <em>restare in orbita</em></h2>
+
+      <div class="orbit-cards">
+        <article class="orbit-card orbit-card--silenzio reveal" data-tilt>
+          <div class="orbit-card-visual" aria-hidden="true">
+            <span class="card-planet"></span>
+            <span class="card-ring"></span>
+          </div>
+          <p class="orbit-card-kicker">Orbita I · 0,8 anni luce</p>
+          <h3>Il Silenzio</h3>
+          <p>
+            Il luogo dove le cose si depositano prima di diventare parole.
+            Qui non si produce niente: si ascolta finché il rumore di fondo
+            diventa una frequenza riconoscibile.
+          </p>
+          <p class="orbit-card-note">Da visitare quando tutto sembra urgente.</p>
+        </article>
+
+        <article class="orbit-card orbit-card--desiderio reveal" data-tilt>
+          <div class="orbit-card-visual" aria-hidden="true">
+            <span class="card-planet"></span>
+            <span class="card-ring"></span>
+          </div>
+          <p class="orbit-card-kicker">Orbita II · 2,4 anni luce</p>
+          <h3>Il Desiderio</h3>
+          <p>
+            La forza che sposta le traiettorie. Ogni progetto, ogni viaggio,
+            ogni «e se provassi?» nasce in questa fascia calda, dove la gravità
+            non trattiene: orienta.
+          </p>
+          <p class="orbit-card-note">Da visitare quando manca una direzione.</p>
+        </article>
+
+        <article class="orbit-card orbit-card--ritorno reveal" data-tilt>
+          <div class="orbit-card-visual" aria-hidden="true">
+            <span class="card-planet"></span>
+            <span class="card-ring"></span>
+          </div>
+          <p class="orbit-card-kicker">Orbita III · 5,1 anni luce</p>
+          <h3>Il Ritorno</h3>
+          <p>
+            Tutto ciò che parte, prima o poi, ripassa vicino a casa —
+            ma con occhi diversi. È l'orbita delle seconde letture,
+            dei luoghi rivisti e delle persone ritrovate.
+          </p>
+          <p class="orbit-card-note">Da visitare quando vuoi capire da dove vieni.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ═══════════════ GENERATORE ═══════════════ -->
+    <section class="section generatore" id="generatore" aria-labelledby="generatore-title">
+      <p class="eyebrow reveal">03 — Generatore</p>
+      <h2 class="section-title reveal" id="generatore-title">Disegna il tuo <em>cielo</em></h2>
+      <p class="section-lede reveal">
+        Ogni costellazione generata qui esiste una sola volta. Clicca sul cielo per
+        aggiungere una stella, oppure lascia che sia il caso a collegare i punti.
+        Quando trovi la tua, scaricala e tienila.
+      </p>
+
+      <div class="generator reveal">
+        <div class="generator-sky">
+          <canvas data-constellation width="960" height="600"
+                  aria-label="Tela interattiva: clicca per aggiungere una stella alla costellazione"></canvas>
+          <p class="generator-hint" aria-hidden="true">clicca sul cielo per aggiungere una stella</p>
+        </div>
+        <aside class="generator-panel">
+          <p class="generator-label">La tua costellazione</p>
+          <h3 class="generator-name" data-constellation-name>—</h3>
+          <p class="generator-poem" data-constellation-poem>Premi il pulsante e guarda cosa succede.</p>
+          <dl class="generator-data">
+            <div>
+              <dt>Stelle</dt>
+              <dd data-star-count>0</dd>
+            </div>
+            <div>
+              <dt>Catalogo</dt>
+              <dd data-catalogue>κ-0000</dd>
+            </div>
+          </dl>
+          <div class="generator-actions">
+            <button class="button button--gold" type="button" data-new-constellation>Nuova costellazione</button>
+            <button class="button button--ghost" type="button" data-add-star>Aggiungi una stella</button>
+            <button class="button button--ghost" type="button" data-download>Scarica come immagine</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═══════════════ DIARIO ═══════════════ -->
+    <section class="section diario" id="diario" aria-labelledby="diario-title">
+      <p class="eyebrow reveal">04 — Diario di luce</p>
+      <h2 class="section-title reveal" id="diario-title">Frammenti da <em>un taccuino orbitale</em></h2>
+
+      <figure class="fragment reveal">
+        <blockquote data-fragment>
+          «Abbiamo chiamato costellazioni i disegni che la solitudine fa con le stelle.»
+        </blockquote>
+        <figcaption data-fragment-source>Frammento n. 1 · solstizio d'inverno</figcaption>
+      </figure>
+      <button class="button button--ghost reveal" type="button" data-next-fragment>Un altro frammento</button>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <time datetime="2026-12-24">24 dic 2026</time>
+          <div>
+            <h3>Prima luce</h3>
+            <p>L'osservatorio apre le porte. La prima stella catalogata porta il nome di chi lo ha voluto: Kappa.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time datetime="2027-03-20">20 mar 2027</time>
+          <div>
+            <h3>Equinozio</h3>
+            <p>Giorno e notte si dividono il cielo in parti uguali. Ottimo momento per ridisegnare una mappa.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <time datetime="2027-08-12">12 ago 2027</time>
+          <div>
+            <h3>Pioggia di Perseidi</h3>
+            <p>Il cielo si riempie di desideri espressi in fretta. L'atlante consiglia di esprimerne uno solo, bene.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ═══════════════ CHIUSURA ═══════════════ -->
+    <section class="closing" aria-labelledby="closing-title">
+      <p class="closing-mark reveal" aria-hidden="true">κ</p>
+      <h2 class="closing-title reveal" id="closing-title">
+        Il cielo è già tuo.<br><em>Ora hai anche la mappa.</em>
+      </h2>
+      <a class="button button--gold reveal" href="#generatore">Torna a disegnare</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>LUMEN</strong> · Atlante delle costellazioni interiori</p>
+    <p>Creato per Kappa con Muse · Prima luce: 24 dicembre 2026</p>
+    <p class="footer-note">Nessuna stella è stata spostata per realizzare questo sito.</p>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
